@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
-from genesis.modules import muffler
+from genesis.modules import actuator, heat_exchanger, muffler, rocket_motor
 
 MODULES = {
     muffler.name: muffler,
+    rocket_motor.name: rocket_motor,
+    actuator.name: actuator,
+    heat_exchanger.name: heat_exchanger,
 }

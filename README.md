@@ -12,15 +12,20 @@ Same pipeline for every module:
 parameters -> geometry -> simulation (theoretical) -> output (model + report)
 ```
 
+## Modules
+
+- `muffler` — exhaust flow/acoustic design (backpressure + transmission loss)
+- `rocket_motor` — converging-diverging nozzle design (thrust, Isp, exit Mach)
+- `actuator` — electromagnetic solenoid actuator (turns, force, power)
+- `heat_exchanger` — shell-and-tube design (effectiveness-NTU thermal performance)
+
+Run `genesis list` to see available modules, `genesis run <module> --param key=value ...`
+to generate a design.
+
 ## Status
 
-Early scaffold. Framework skeleton first, then one module at a time:
-
-1. Framework skeleton (parameters -> geometry -> file export)
-2. Muffler / exhaust flow module
-3. Battery module
-4. Heat exchanger module
-5. Structural / mechanical module
+Early scaffold, growing one module at a time. Still to add: battery,
+structural/mechanical.
 
 ## Downloads
 
