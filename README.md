@@ -18,6 +18,7 @@ parameters -> geometry -> simulation (theoretical) -> output (model + report)
 - `rocket_motor` — converging-diverging nozzle design (thrust, Isp, exit Mach)
 - `actuator` — electromagnetic solenoid actuator (turns, force, power)
 - `heat_exchanger` — shell-and-tube design (effectiveness-NTU thermal performance)
+- `magnetism` — permanent-magnet pair design (attraction/repulsion force, field strength)
 
 Run `genesis list` to see available modules, `genesis run <module> --param key=value ...`
 to generate a design.
