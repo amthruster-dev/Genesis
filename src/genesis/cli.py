@@ -15,6 +15,14 @@ from pathlib import Path
 from genesis.core.pipeline import export, run
 from genesis.registry import MODULES
 
+DISCLAIMER = (
+    "Genesis is proprietary software, provided AS IS with no warranty.\n"
+    "All outputs are theoretical estimates only, not validated against\n"
+    "real-world data. You are solely responsible for verifying any design\n"
+    "before building, printing, or using it. See TERMS_AND_DISCLAIMER.md\n"
+    "and LICENSE.md for full terms.\n"
+)
+
 
 def _parse_params(pairs: list[str]) -> dict[str, float | str]:
     params: dict[str, float | str] = {}
@@ -43,6 +51,8 @@ def main(argv: list[str] | None = None) -> int:
     run_parser.add_argument("--out", default="./genesis_output", help="Output directory")
 
     args = parser.parse_args(argv)
+
+    print(DISCLAIMER)
 
     if args.command == "list":
         for module_name in sorted(MODULES):

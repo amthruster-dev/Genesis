@@ -53,3 +53,9 @@ Download the latest `Genesis-windows.zip` from there.
 pip install -e .[dev]
 pytest
 ```
+
+## License, Terms & Disclaimer
+
+This is proprietary software — see [LICENSE.md](LICENSE.md). Before
+using Genesis or any design it generates, read
+[TERMS_AND_DISCLAIMER.md](TERMS_AND_DISCLAIMER.md).
