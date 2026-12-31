@@ -19,14 +19,27 @@ parameters -> geometry -> simulation (theoretical) -> output (model + report)
 - `actuator` — electromagnetic solenoid actuator (turns, force, power)
 - `heat_exchanger` — shell-and-tube design (effectiveness-NTU thermal performance)
 - `magnetism` — permanent-magnet pair design (attraction/repulsion force, field strength)
+- `battery` — cell-pack design (voltage, capacity, energy density, runtime)
+- `structural_bracket` — cantilever bracket design (bending stress, deflection, safety factor)
+- `pump` — centrifugal impeller design (flow rate, head, hydraulic power)
+- `propeller` — propeller/fan blade design (thrust, torque, power via momentum theory)
+- `gear` — spur gear design (ratio, tooth bending stress via Lewis equation)
+- `spring` — helical compression spring design (spring rate, stress, life)
+- `antenna` — half-wave dipole design (element length, gain, impedance)
+- `piping` — pipe/manifold design (pressure drop, flow velocity, fittings)
+- `heatsink` — finned heatsink design (thermal resistance, temp rise)
+- `bearing` — ball bearing design (dynamic load rating, L10 life)
 
 Run `genesis list` to see available modules, `genesis run <module> --param key=value ...`
 to generate a design.
 
 ## Status
 
-Early scaffold, growing one module at a time. Still to add: battery,
-structural/mechanical.
+15 modules built, each theoretical (uncalibrated against real test
+data — see each module's output warnings/notes). Not included:
+perpetual motion (violates conservation of energy, not a real
+engineering domain) and a standalone "gravity" module (not a
+buildable device on its own).
 
 ## Downloads
 
